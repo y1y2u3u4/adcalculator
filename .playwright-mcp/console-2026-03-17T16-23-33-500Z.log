@@ -1,0 +1,42 @@
+[   19420ms] [ERROR] %c%d font-size:0;color:transparent NaN @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   19420ms] [ERROR] %c%d font-size:0;color:transparent NaN @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   19421ms] [WARNING] %c%d font-size:0;color:transparent NaN @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   19421ms] [WARNING] %c%d font-size:0;color:transparent NaN @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   19678ms] [ERROR]  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback. @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20225ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/pat/9ddd58315f332f0b/1773764632289/ae853288c8bc4b054b43839910ca539fc11a9d2ed1f9a2c968a6e5dc615654f6/oZ0WiUCDZcYIy5d:0
+[   20261ms] [ERROR] Permissions policy violation: xr-spatial-tracking is not allowed in this document. @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20261ms] [ERROR] Permissions policy violation: xr-spatial-tracking is not allowed in this document. @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20268ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20354ms] [WARNING] WebGL: INVALID_ENUM: renderbufferStorage: EXT_color_buffer_float/EXT_color_buffer_half_float not enabled @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20354ms] [WARNING] WebGL: INVALID_ENUM: renderbufferStorage: EXT_color_buffer_float/EXT_color_buffer_half_float not enabled @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20354ms] [WARNING] WebGL: INVALID_ENUM: renderbufferStorage: EXT_color_buffer_float/EXT_color_buffer_half_float not enabled @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20355ms] [WARNING] WebGL: INVALID_ENUM: renderbufferStorage: EXT_color_buffer_float not enabled @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20355ms] [WARNING] WebGL: INVALID_ENUM: renderbufferStorage: EXT_color_buffer_float not enabled @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20355ms] [WARNING] WebGL: INVALID_ENUM: renderbufferStorage: EXT_color_buffer_float not enabled @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   20355ms] [WARNING] WebGL: INVALID_ENUM: renderbufferStorage: EXT_color_buffer_float not enabled @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   22369ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://static.cloudflareinsights.com/beacon.min.js:0
+[   22395ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location:0
+[   23793ms] TypeError: Cannot read properties of null (reading 'appendChild')
+    at ez.append (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:24382)
+    at ou.insertPcHtml (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:246775)
+    at rs.<anonymous> (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:490508)
+    at Object.next (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:1971)
+    at https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:945
+    at new Promise (<anonymous>)
+    at r (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:696)
+    at rs.windowLoadBanner (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:489200)
+    at HTMLHtmlElement.r (https://dash.cloudflare.com/cf-b9849d3b09d1015c.js:3:506513)
+    at ez.trigger (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:23264)
+    at tf.loadBanner (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:148551)
+    at of.LoadBanner (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:358388)
+    at https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:511401
+    at Object.next (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:1971)
+    at s (https://dash.cloudflare.com/static/vendor/onetrust/oneTrust_production/scripttemplates/202506.1.0/otBannerSdk.js:1:750)
+[   24295ms] [WARNING] The resource https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/cmg/1 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/dgh0k/0x4AAAAAAAJel0iaAR3mgkjp/light/fbE/new/flexible?lang=auto:0
+[   24710ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://js.stripe.com/clover/stripe.js:0
+[   24717ms] Error: Failed to load Stripe.js
+    at HTMLScriptElement.y (https://dash.cloudflare.com/cf-4039a3ce44a53cd6.js:3:13981)
+    at HTMLScriptElement.r (https://dash.cloudflare.com/cf-b9849d3b09d1015c.js:3:506513)
+[   53756ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://dash.cloudflare.com/cdn-cgi/zaraz/t:0
+[   53764ms] undefined
+[   53765ms] Unexpected token '<', "<!DOCTYPE "... is not valid JSON
